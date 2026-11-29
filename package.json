@@ -21,7 +21,7 @@
 		"test": "echo 'No test script defined for this project'"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.9",
 		"@commitlint/cli": "^21.2.4",
 		"@commitlint/config-conventional": "^21.0.2",
 		"@semantic-release/changelog": "^7.0.0",
