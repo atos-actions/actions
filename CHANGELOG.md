@@ -1,3 +1,12 @@
+## [3.2.27](https://github.com/atos-actions/actions/compare/v3.2.26...v3.2.27) (2026-12-02)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.8 to 2.6.9 ([#326](https://github.com/atos-actions/actions/issues/326)) ([aa09a30](https://github.com/atos-actions/actions/commit/aa09a30a5b8322067b17d31cb2734ae1bc169fda))
+* **deps-dev:** bump lefthook from 2.2.2 to 2.2.4 ([#325](https://github.com/atos-actions/actions/issues/325)) ([a716f3a](https://github.com/atos-actions/actions/commit/a716f3af618685e88821930eea2874c49465a23e))
+* **deps-dev:** bump the commitlint group with 2 updates ([#327](https://github.com/atos-actions/actions/issues/327)) ([1a491dd](https://github.com/atos-actions/actions/commit/1a491ddfb79e050691a375189bf8a3d21e96dc68))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#328](https://github.com/atos-actions/actions/issues/328)) ([03b2472](https://github.com/atos-actions/actions/commit/03b2472d08e98a5df864969fd98150b78bf12b91))
+
 ## [3.2.26](https://github.com/atos-actions/actions/compare/v3.2.25...v3.2.26) (2026-11-22)
 
 ### Dependencies and Other Build Updates
