@@ -1,3 +1,10 @@
+## [3.2.28](https://github.com/atos-actions/actions/compare/v3.2.27...v3.2.28) (2026-12-07)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.9 to 2.6.10 ([#330](https://github.com/atos-actions/actions/issues/330)) ([4afc0ce](https://github.com/atos-actions/actions/commit/4afc0ce56407ad1d4d456b0621e927961d023267))
+* **deps:** bump actions/setup-node from 7.1.0 to 7.2.0 ([#329](https://github.com/atos-actions/actions/issues/329)) ([5dc1ec2](https://github.com/atos-actions/actions/commit/5dc1ec24efb884a2a16f66cb1db5912f708b9de3))
+
 ## [3.2.27](https://github.com/atos-actions/actions/compare/v3.2.26...v3.2.27) (2026-12-02)
 
 ### Dependencies and Other Build Updates
