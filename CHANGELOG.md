@@ -1,3 +1,10 @@
+## [3.2.29](https://github.com/atos-actions/actions/compare/v3.2.28...v3.2.29) (2026-12-10)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump lefthook from 2.2.4 to 2.3.2 ([#333](https://github.com/atos-actions/actions/issues/333)) ([d5d0104](https://github.com/atos-actions/actions/commit/d5d0104e8a1bd7ec4688d0d5daa4a0476789b6c6))
+* **deps:** bump semantic-release from 26.0.1 to 26.0.2 in the semantic-release group ([#332](https://github.com/atos-actions/actions/issues/332)) ([d097065](https://github.com/atos-actions/actions/commit/d097065ca3095d9ec0165a74021bd8a9a8e4b02f))
+
 ## [3.2.28](https://github.com/atos-actions/actions/compare/v3.2.27...v3.2.28) (2026-12-07)
 
 ### Dependencies and Other Build Updates
