@@ -1,3 +1,11 @@
+## [3.2.30](https://github.com/atos-actions/actions/compare/v3.2.29...v3.2.30) (2026-12-21)
+
+### Dependencies and Other Build Updates
+
+* **deps-dev:** bump @biomejs/biome from 2.6.10 to 2.6.11 ([#334](https://github.com/atos-actions/actions/issues/334)) ([abda120](https://github.com/atos-actions/actions/commit/abda120011ebab9f5f5b86e21e5cd21c35d3d9bb))
+* **deps-dev:** bump lefthook from 2.3.2 to 2.3.3 ([#336](https://github.com/atos-actions/actions/issues/336)) ([a92d2e4](https://github.com/atos-actions/actions/commit/a92d2e401e5b8206b3ba42e2d1e424741f687791))
+* **deps:** bump actions/create-github-app-token from 3.4.0 to 3.5.0 ([#337](https://github.com/atos-actions/actions/issues/337)) ([c8cbb71](https://github.com/atos-actions/actions/commit/c8cbb717373d6b3893733a46e7651ef48d41c963))
+
 ## [3.2.29](https://github.com/atos-actions/actions/compare/v3.2.28...v3.2.29) (2026-12-10)
 
 ### Dependencies and Other Build Updates
